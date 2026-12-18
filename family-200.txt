@@ -1,0 +1,200 @@
+L=  1 n=  9 gamma_t=  4 ceil(dist_avg)=  3
+L=  2 n= 10 gamma_t=  4 ceil(dist_avg)=  4
+L=  3 n= 11 gamma_t=  5 ceil(dist_avg)=  5
+L=  4 n= 12 gamma_t=  6 ceil(dist_avg)=  5
+L=  5 n= 13 gamma_t=  6 ceil(dist_avg)=  6
+L=  6 n= 14 gamma_t=  6 ceil(dist_avg)=  6
+L=  7 n= 15 gamma_t=  7 ceil(dist_avg)=  7
+L=  8 n= 16 gamma_t=  8 ceil(dist_avg)=  8
+L=  9 n= 17 gamma_t=  8 ceil(dist_avg)=  8
+L= 10 n= 18 gamma_t=  8 ceil(dist_avg)=  9  COUNTEREXAMPLE
+L= 11 n= 19 gamma_t=  9 ceil(dist_avg)=  9
+L= 12 n= 20 gamma_t= 10 ceil(dist_avg)= 10
+L= 13 n= 21 gamma_t= 10 ceil(dist_avg)= 10
+L= 14 n= 22 gamma_t= 10 ceil(dist_avg)= 11  COUNTEREXAMPLE
+L= 15 n= 23 gamma_t= 11 ceil(dist_avg)= 11
+L= 16 n= 24 gamma_t= 12 ceil(dist_avg)= 12
+L= 17 n= 25 gamma_t= 12 ceil(dist_avg)= 12
+L= 18 n= 26 gamma_t= 12 ceil(dist_avg)= 13  COUNTEREXAMPLE
+L= 19 n= 27 gamma_t= 13 ceil(dist_avg)= 13
+L= 20 n= 28 gamma_t= 14 ceil(dist_avg)= 14
+L= 21 n= 29 gamma_t= 14 ceil(dist_avg)= 14
+L= 22 n= 30 gamma_t= 14 ceil(dist_avg)= 15  COUNTEREXAMPLE
+L= 23 n= 31 gamma_t= 15 ceil(dist_avg)= 16  COUNTEREXAMPLE
+L= 24 n= 32 gamma_t= 16 ceil(dist_avg)= 16
+L= 25 n= 33 gamma_t= 16 ceil(dist_avg)= 17  COUNTEREXAMPLE
+L= 26 n= 34 gamma_t= 16 ceil(dist_avg)= 17  COUNTEREXAMPLE
+L= 27 n= 35 gamma_t= 17 ceil(dist_avg)= 18  COUNTEREXAMPLE
+L= 28 n= 36 gamma_t= 18 ceil(dist_avg)= 18
+L= 29 n= 37 gamma_t= 18 ceil(dist_avg)= 19  COUNTEREXAMPLE
+L= 30 n= 38 gamma_t= 18 ceil(dist_avg)= 19  COUNTEREXAMPLE
+L= 31 n= 39 gamma_t= 19 ceil(dist_avg)= 20  COUNTEREXAMPLE
+L= 32 n= 40 gamma_t= 20 ceil(dist_avg)= 20
+L= 33 n= 41 gamma_t= 20 ceil(dist_avg)= 21  COUNTEREXAMPLE
+L= 34 n= 42 gamma_t= 20 ceil(dist_avg)= 21  COUNTEREXAMPLE
+L= 35 n= 43 gamma_t= 21 ceil(dist_avg)= 22  COUNTEREXAMPLE
+L= 36 n= 44 gamma_t= 22 ceil(dist_avg)= 22
+L= 37 n= 45 gamma_t= 22 ceil(dist_avg)= 23  COUNTEREXAMPLE
+L= 38 n= 46 gamma_t= 22 ceil(dist_avg)= 23  COUNTEREXAMPLE
+L= 39 n= 47 gamma_t= 23 ceil(dist_avg)= 24  COUNTEREXAMPLE
+L= 40 n= 48 gamma_t= 24 ceil(dist_avg)= 24
+L= 41 n= 49 gamma_t= 24 ceil(dist_avg)= 25  COUNTEREXAMPLE
+L= 42 n= 50 gamma_t= 24 ceil(dist_avg)= 25  COUNTEREXAMPLE
+L= 43 n= 51 gamma_t= 25 ceil(dist_avg)= 26  COUNTEREXAMPLE
+L= 44 n= 52 gamma_t= 26 ceil(dist_avg)= 26
+L= 45 n= 53 gamma_t= 26 ceil(dist_avg)= 27  COUNTEREXAMPLE
+L= 46 n= 54 gamma_t= 26 ceil(dist_avg)= 27  COUNTEREXAMPLE
+L= 47 n= 55 gamma_t= 27 ceil(dist_avg)= 28  COUNTEREXAMPLE
+L= 48 n= 56 gamma_t= 28 ceil(dist_avg)= 28
+L= 49 n= 57 gamma_t= 28 ceil(dist_avg)= 29  COUNTEREXAMPLE
+L= 50 n= 58 gamma_t= 28 ceil(dist_avg)= 29  COUNTEREXAMPLE
+L= 51 n= 59 gamma_t= 29 ceil(dist_avg)= 30  COUNTEREXAMPLE
+L= 52 n= 60 gamma_t= 30 ceil(dist_avg)= 30
+L= 53 n= 61 gamma_t= 30 ceil(dist_avg)= 31  COUNTEREXAMPLE
+L= 54 n= 62 gamma_t= 30 ceil(dist_avg)= 31  COUNTEREXAMPLE
+L= 55 n= 63 gamma_t= 31 ceil(dist_avg)= 32  COUNTEREXAMPLE
+L= 56 n= 64 gamma_t= 32 ceil(dist_avg)= 32
+L= 57 n= 65 gamma_t= 32 ceil(dist_avg)= 33  COUNTEREXAMPLE
+L= 58 n= 66 gamma_t= 32 ceil(dist_avg)= 33  COUNTEREXAMPLE
+L= 59 n= 67 gamma_t= 33 ceil(dist_avg)= 34  COUNTEREXAMPLE
+L= 60 n= 68 gamma_t= 34 ceil(dist_avg)= 34
+L= 61 n= 69 gamma_t= 34 ceil(dist_avg)= 35  COUNTEREXAMPLE
+L= 62 n= 70 gamma_t= 34 ceil(dist_avg)= 35  COUNTEREXAMPLE
+L= 63 n= 71 gamma_t= 35 ceil(dist_avg)= 36  COUNTEREXAMPLE
+L= 64 n= 72 gamma_t= 36 ceil(dist_avg)= 36
+L= 65 n= 73 gamma_t= 36 ceil(dist_avg)= 37  COUNTEREXAMPLE
+L= 66 n= 74 gamma_t= 36 ceil(dist_avg)= 37  COUNTEREXAMPLE
+L= 67 n= 75 gamma_t= 37 ceil(dist_avg)= 38  COUNTEREXAMPLE
+L= 68 n= 76 gamma_t= 38 ceil(dist_avg)= 38
+L= 69 n= 77 gamma_t= 38 ceil(dist_avg)= 39  COUNTEREXAMPLE
+L= 70 n= 78 gamma_t= 38 ceil(dist_avg)= 39  COUNTEREXAMPLE
+L= 71 n= 79 gamma_t= 39 ceil(dist_avg)= 40  COUNTEREXAMPLE
+L= 72 n= 80 gamma_t= 40 ceil(dist_avg)= 40
+L= 73 n= 81 gamma_t= 40 ceil(dist_avg)= 41  COUNTEREXAMPLE
+L= 74 n= 82 gamma_t= 40 ceil(dist_avg)= 41  COUNTEREXAMPLE
+L= 75 n= 83 gamma_t= 41 ceil(dist_avg)= 42  COUNTEREXAMPLE
+L= 76 n= 84 gamma_t= 42 ceil(dist_avg)= 42
+L= 77 n= 85 gamma_t= 42 ceil(dist_avg)= 43  COUNTEREXAMPLE
+L= 78 n= 86 gamma_t= 42 ceil(dist_avg)= 43  COUNTEREXAMPLE
+L= 79 n= 87 gamma_t= 43 ceil(dist_avg)= 44  COUNTEREXAMPLE
+L= 80 n= 88 gamma_t= 44 ceil(dist_avg)= 44
+L= 81 n= 89 gamma_t= 44 ceil(dist_avg)= 45  COUNTEREXAMPLE
+L= 82 n= 90 gamma_t= 44 ceil(dist_avg)= 45  COUNTEREXAMPLE
+L= 83 n= 91 gamma_t= 45 ceil(dist_avg)= 46  COUNTEREXAMPLE
+L= 84 n= 92 gamma_t= 46 ceil(dist_avg)= 46
+L= 85 n= 93 gamma_t= 46 ceil(dist_avg)= 47  COUNTEREXAMPLE
+L= 86 n= 94 gamma_t= 46 ceil(dist_avg)= 47  COUNTEREXAMPLE
+L= 87 n= 95 gamma_t= 47 ceil(dist_avg)= 48  COUNTEREXAMPLE
+L= 88 n= 96 gamma_t= 48 ceil(dist_avg)= 48
+L= 89 n= 97 gamma_t= 48 ceil(dist_avg)= 49  COUNTEREXAMPLE
+L= 90 n= 98 gamma_t= 48 ceil(dist_avg)= 49  COUNTEREXAMPLE
+L= 91 n= 99 gamma_t= 49 ceil(dist_avg)= 50  COUNTEREXAMPLE
+L= 92 n=100 gamma_t= 50 ceil(dist_avg)= 50
+L= 93 n=101 gamma_t= 50 ceil(dist_avg)= 51  COUNTEREXAMPLE
+L= 94 n=102 gamma_t= 50 ceil(dist_avg)= 51  COUNTEREXAMPLE
+L= 95 n=103 gamma_t= 51 ceil(dist_avg)= 52  COUNTEREXAMPLE
+L= 96 n=104 gamma_t= 52 ceil(dist_avg)= 52
+L= 97 n=105 gamma_t= 52 ceil(dist_avg)= 53  COUNTEREXAMPLE
+L= 98 n=106 gamma_t= 52 ceil(dist_avg)= 53  COUNTEREXAMPLE
+L= 99 n=107 gamma_t= 53 ceil(dist_avg)= 54  COUNTEREXAMPLE
+L=100 n=108 gamma_t= 54 ceil(dist_avg)= 54
+L=101 n=109 gamma_t= 54 ceil(dist_avg)= 55  COUNTEREXAMPLE
+L=102 n=110 gamma_t= 54 ceil(dist_avg)= 55  COUNTEREXAMPLE
+L=103 n=111 gamma_t= 55 ceil(dist_avg)= 56  COUNTEREXAMPLE
+L=104 n=112 gamma_t= 56 ceil(dist_avg)= 56
+L=105 n=113 gamma_t= 56 ceil(dist_avg)= 57  COUNTEREXAMPLE
+L=106 n=114 gamma_t= 56 ceil(dist_avg)= 57  COUNTEREXAMPLE
+L=107 n=115 gamma_t= 57 ceil(dist_avg)= 58  COUNTEREXAMPLE
+L=108 n=116 gamma_t= 58 ceil(dist_avg)= 58
+L=109 n=117 gamma_t= 58 ceil(dist_avg)= 59  COUNTEREXAMPLE
+L=110 n=118 gamma_t= 58 ceil(dist_avg)= 59  COUNTEREXAMPLE
+L=111 n=119 gamma_t= 59 ceil(dist_avg)= 60  COUNTEREXAMPLE
+L=112 n=120 gamma_t= 60 ceil(dist_avg)= 60
+L=113 n=121 gamma_t= 60 ceil(dist_avg)= 61  COUNTEREXAMPLE
+L=114 n=122 gamma_t= 60 ceil(dist_avg)= 61  COUNTEREXAMPLE
+L=115 n=123 gamma_t= 61 ceil(dist_avg)= 62  COUNTEREXAMPLE
+L=116 n=124 gamma_t= 62 ceil(dist_avg)= 62
+L=117 n=125 gamma_t= 62 ceil(dist_avg)= 63  COUNTEREXAMPLE
+L=118 n=126 gamma_t= 62 ceil(dist_avg)= 63  COUNTEREXAMPLE
+L=119 n=127 gamma_t= 63 ceil(dist_avg)= 64  COUNTEREXAMPLE
+L=120 n=128 gamma_t= 64 ceil(dist_avg)= 64
+L=121 n=129 gamma_t= 64 ceil(dist_avg)= 65  COUNTEREXAMPLE
+L=122 n=130 gamma_t= 64 ceil(dist_avg)= 65  COUNTEREXAMPLE
+L=123 n=131 gamma_t= 65 ceil(dist_avg)= 66  COUNTEREXAMPLE
+L=124 n=132 gamma_t= 66 ceil(dist_avg)= 66
+L=125 n=133 gamma_t= 66 ceil(dist_avg)= 67  COUNTEREXAMPLE
+L=126 n=134 gamma_t= 66 ceil(dist_avg)= 67  COUNTEREXAMPLE
+L=127 n=135 gamma_t= 67 ceil(dist_avg)= 68  COUNTEREXAMPLE
+L=128 n=136 gamma_t= 68 ceil(dist_avg)= 68
+L=129 n=137 gamma_t= 68 ceil(dist_avg)= 69  COUNTEREXAMPLE
+L=130 n=138 gamma_t= 68 ceil(dist_avg)= 69  COUNTEREXAMPLE
+L=131 n=139 gamma_t= 69 ceil(dist_avg)= 70  COUNTEREXAMPLE
+L=132 n=140 gamma_t= 70 ceil(dist_avg)= 70
+L=133 n=141 gamma_t= 70 ceil(dist_avg)= 71  COUNTEREXAMPLE
+L=134 n=142 gamma_t= 70 ceil(dist_avg)= 71  COUNTEREXAMPLE
+L=135 n=143 gamma_t= 71 ceil(dist_avg)= 72  COUNTEREXAMPLE
+L=136 n=144 gamma_t= 72 ceil(dist_avg)= 72
+L=137 n=145 gamma_t= 72 ceil(dist_avg)= 73  COUNTEREXAMPLE
+L=138 n=146 gamma_t= 72 ceil(dist_avg)= 73  COUNTEREXAMPLE
+L=139 n=147 gamma_t= 73 ceil(dist_avg)= 74  COUNTEREXAMPLE
+L=140 n=148 gamma_t= 74 ceil(dist_avg)= 74
+L=141 n=149 gamma_t= 74 ceil(dist_avg)= 75  COUNTEREXAMPLE
+L=142 n=150 gamma_t= 74 ceil(dist_avg)= 75  COUNTEREXAMPLE
+L=143 n=151 gamma_t= 75 ceil(dist_avg)= 76  COUNTEREXAMPLE
+L=144 n=152 gamma_t= 76 ceil(dist_avg)= 76
+L=145 n=153 gamma_t= 76 ceil(dist_avg)= 77  COUNTEREXAMPLE
+L=146 n=154 gamma_t= 76 ceil(dist_avg)= 77  COUNTEREXAMPLE
+L=147 n=155 gamma_t= 77 ceil(dist_avg)= 78  COUNTEREXAMPLE
+L=148 n=156 gamma_t= 78 ceil(dist_avg)= 78
+L=149 n=157 gamma_t= 78 ceil(dist_avg)= 79  COUNTEREXAMPLE
+L=150 n=158 gamma_t= 78 ceil(dist_avg)= 79  COUNTEREXAMPLE
+L=151 n=159 gamma_t= 79 ceil(dist_avg)= 80  COUNTEREXAMPLE
+L=152 n=160 gamma_t= 80 ceil(dist_avg)= 80
+L=153 n=161 gamma_t= 80 ceil(dist_avg)= 81  COUNTEREXAMPLE
+L=154 n=162 gamma_t= 80 ceil(dist_avg)= 81  COUNTEREXAMPLE
+L=155 n=163 gamma_t= 81 ceil(dist_avg)= 82  COUNTEREXAMPLE
+L=156 n=164 gamma_t= 82 ceil(dist_avg)= 82
+L=157 n=165 gamma_t= 82 ceil(dist_avg)= 83  COUNTEREXAMPLE
+L=158 n=166 gamma_t= 82 ceil(dist_avg)= 83  COUNTEREXAMPLE
+L=159 n=167 gamma_t= 83 ceil(dist_avg)= 84  COUNTEREXAMPLE
+L=160 n=168 gamma_t= 84 ceil(dist_avg)= 84
+L=161 n=169 gamma_t= 84 ceil(dist_avg)= 85  COUNTEREXAMPLE
+L=162 n=170 gamma_t= 84 ceil(dist_avg)= 85  COUNTEREXAMPLE
+L=163 n=171 gamma_t= 85 ceil(dist_avg)= 86  COUNTEREXAMPLE
+L=164 n=172 gamma_t= 86 ceil(dist_avg)= 86
+L=165 n=173 gamma_t= 86 ceil(dist_avg)= 87  COUNTEREXAMPLE
+L=166 n=174 gamma_t= 86 ceil(dist_avg)= 87  COUNTEREXAMPLE
+L=167 n=175 gamma_t= 87 ceil(dist_avg)= 88  COUNTEREXAMPLE
+L=168 n=176 gamma_t= 88 ceil(dist_avg)= 88
+L=169 n=177 gamma_t= 88 ceil(dist_avg)= 89  COUNTEREXAMPLE
+L=170 n=178 gamma_t= 88 ceil(dist_avg)= 89  COUNTEREXAMPLE
+L=171 n=179 gamma_t= 89 ceil(dist_avg)= 90  COUNTEREXAMPLE
+L=172 n=180 gamma_t= 90 ceil(dist_avg)= 90
+L=173 n=181 gamma_t= 90 ceil(dist_avg)= 91  COUNTEREXAMPLE
+L=174 n=182 gamma_t= 90 ceil(dist_avg)= 91  COUNTEREXAMPLE
+L=175 n=183 gamma_t= 91 ceil(dist_avg)= 92  COUNTEREXAMPLE
+L=176 n=184 gamma_t= 92 ceil(dist_avg)= 92
+L=177 n=185 gamma_t= 92 ceil(dist_avg)= 93  COUNTEREXAMPLE
+L=178 n=186 gamma_t= 92 ceil(dist_avg)= 93  COUNTEREXAMPLE
+L=179 n=187 gamma_t= 93 ceil(dist_avg)= 94  COUNTEREXAMPLE
+L=180 n=188 gamma_t= 94 ceil(dist_avg)= 94
+L=181 n=189 gamma_t= 94 ceil(dist_avg)= 95  COUNTEREXAMPLE
+L=182 n=190 gamma_t= 94 ceil(dist_avg)= 95  COUNTEREXAMPLE
+L=183 n=191 gamma_t= 95 ceil(dist_avg)= 96  COUNTEREXAMPLE
+L=184 n=192 gamma_t= 96 ceil(dist_avg)= 96
+L=185 n=193 gamma_t= 96 ceil(dist_avg)= 97  COUNTEREXAMPLE
+L=186 n=194 gamma_t= 96 ceil(dist_avg)= 97  COUNTEREXAMPLE
+L=187 n=195 gamma_t= 97 ceil(dist_avg)= 98  COUNTEREXAMPLE
+L=188 n=196 gamma_t= 98 ceil(dist_avg)= 98
+L=189 n=197 gamma_t= 98 ceil(dist_avg)= 99  COUNTEREXAMPLE
+L=190 n=198 gamma_t= 98 ceil(dist_avg)= 99  COUNTEREXAMPLE
+L=191 n=199 gamma_t= 99 ceil(dist_avg)=100  COUNTEREXAMPLE
+L=192 n=200 gamma_t=100 ceil(dist_avg)=100
+L=193 n=201 gamma_t=100 ceil(dist_avg)=101  COUNTEREXAMPLE
+L=194 n=202 gamma_t=100 ceil(dist_avg)=101  COUNTEREXAMPLE
+L=195 n=203 gamma_t=101 ceil(dist_avg)=102  COUNTEREXAMPLE
+L=196 n=204 gamma_t=102 ceil(dist_avg)=102
+L=197 n=205 gamma_t=102 ceil(dist_avg)=103  COUNTEREXAMPLE
+L=198 n=206 gamma_t=102 ceil(dist_avg)=103  COUNTEREXAMPLE
+L=199 n=207 gamma_t=103 ceil(dist_avg)=104  COUNTEREXAMPLE
+L=200 n=208 gamma_t=104 ceil(dist_avg)=104

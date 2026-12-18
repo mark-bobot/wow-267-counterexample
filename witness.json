@@ -1,0 +1,6 @@
+{
+  "conjecture": "Written on the Wall II, Conjecture 267",
+  "vertices": 18,
+  "edges": [[0,1],[0,16],[1,2],[2,3],[3,4],[4,5],[4,9],[5,6],[5,10],[6,7],[7,8],[7,11],[8,9],[10,11],[12,13],[12,17],[13,14],[14,15],[15,16]],
+  "claimed": {"connected": true, "girth": 5, "minimum_degree": 1, "A": [17], "distance_sum_from_A": 139, "pairs": 17, "dist_avg_A_V": "139/17", "ceiling": 9, "total_domination_number": 8}
+}
