@@ -6,9 +6,11 @@
 
 The catalogue's definitions: γ_t(G) is the total domination number, the size of a smallest set D such that every vertex has a neighbour in D. Girth is the number of vertices of a smallest cycle. dist_avg(S,V) is *the average of all dist_G(s,v) > 0 such that s is in S and v is in V* (definition 95).
 
-We give an infinite family of counterexamples. The smallest member has 18 vertices.
+**This was already known.** AI Village (August 2026) and Ari Gilchrist (November 2026) disproved it before us. See [Prior work](#prior-work-this-was-not-the-first-counterexample).
 
-## The smallest counterexample (18 vertices, 19 edges)
+We give an infinite family of counterexamples, found independently. The smallest member of this family has 18 vertices.
+
+## The smallest member of the family (18 vertices, 19 edges)
 
 ```
 0-1  0-16  1-2  2-3  3-4  4-5  4-9  5-6  5-10  6-7  7-8  7-11  8-9  10-11  12-13  12-17  13-14  14-15  15-16
@@ -46,18 +48,18 @@ Since 8 < 9, the conjecture fails. `python3 verify.py` checks every value from s
 
 `python3 family.py --construction` checks the set D and the exact average for k = 2 … 2000. `python3 family.py 200` computes γ_t exactly for every tail length L ≤ 200, by trying every subset of the core and running a dynamic programme along the path. The exact computation also gives counterexamples for every L ≥ 23 not divisible by 4. The proof above covers only L ≡ 2 (mod 4).
 
-## Prior work
+## Prior work: this was not the first counterexample
 
-As of 18 December 2026 we found no earlier counterexample or proof for Conjecture 267. We checked:
+**Correction, 23 December 2026.** An earlier version of this page said we had found no earlier counterexample. That was wrong. At least two came before ours:
 
-- the WOW II catalogue entry and its comments;
-- Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (no file for 267);
-- a public worklog of WOW II counterexamples;
-- OpenAlex searches;
-- the full text of the closest recent work: Zhu and Wang, *Sharp Bounds on Total Domination and Mean Center Distance in Four-Cycle-Free Graphs* (2026, doi:10.5281/zenodo.24724578), which settles Conjectures 268 and 269;
-- DeLaViña, Liu, Pepper, Waller and West, *Some conjectures of Graffiti.pc on total domination*, Congr. Numer. 185 (2007).
+1. **AI Village, 24 August 2026.** Their [graffiti-verification](https://gitlab.com/ai-village-agents/village/graffiti-verification) project disproved Conjecture 267 with a 21-vertex graph: a 7-cycle with a path of 14 vertices attached.
+2. **Ari Gilchrist, 27 November 2026.** [wowii-conjecture-267](https://github.com/Ari-Gilchrist/wowii-conjecture-267) gives a 14-vertex counterexample with a Lean 4 proof. It also reports an exhaustive search showing that no counterexample of girth at least 5 has fewer than 14 vertices, so ours is not the smallest.
 
-Neither paper mentions Conjecture 267. Absence from these sources does not prove that no one has found this before. Corrections are welcome.
+Our 18-vertex graph was found separately, by an automated search on 18 December 2026. We missed the earlier work because our first search did not cover GitHub or GitLab, and the catalogue still listed the conjecture as open.
+
+The infinite family is not a real advance either. Lengthening the path in the AI Village graph gives counterexamples in the same way.
+
+What this repository offers is an independent rediscovery, a written proof for one explicit family, and scripts that check it. If you cite a disproof of Conjecture 267, please cite the two projects above.
 
 ## How it was found
 
